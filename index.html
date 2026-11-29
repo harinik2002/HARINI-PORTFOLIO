@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Harini K | Java Backend Engineer</title>
-    <meta name="description" content="Harini K is a Java backend engineer focused on backend systems, microservices, REST APIs, security, and scalable application infrastructure." />
+    <title>Harini K | Java Backend Developer</title>
+    <meta name="description" content="Harini K is a Java Backend Developer with 2.7+ years building production-grade Spring Boot microservices for e-commerce platforms." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -532,6 +532,13 @@
             gap: 10px;
         }
 
+        .project-name {
+            font-family: 'JetBrains Mono', monospace;
+            font-size: 0.82rem;
+            color: var(--accent-2);
+            margin-bottom: 14px;
+        }
+
         .projects-grid {
             display: grid;
             grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -792,6 +799,60 @@
             .info-list li {
                 grid-template-columns: 1fr;
             }
+
+            /* Tighter cards on phones */
+            .experience-item,
+            .project-card,
+            .cert-card,
+            .skill-group,
+            .edu-card,
+            .contact-box {
+                padding: 20px 18px;
+            }
+
+            .role-head {
+                margin-bottom: 14px;
+            }
+
+            .role-head h3 {
+                font-size: 1.3rem;
+                margin-bottom: 6px;
+            }
+
+            /* Company and dates stacked closely, not floating apart */
+            .role-meta {
+                flex-direction: column;
+                gap: 2px;
+                font-size: 0.74rem;
+                line-height: 1.5;
+            }
+
+            .role-meta span:first-child {
+                color: var(--muted);
+            }
+
+            p {
+                font-size: 0.98rem;
+            }
+
+            .experience-item ul,
+            .project-card ul {
+                font-size: 0.94rem;
+                line-height: 1.55;
+                gap: 8px;
+                padding-left: 16px;
+            }
+
+            .role-badges {
+                gap: 6px;
+                margin-top: 16px;
+            }
+
+            .role-badges span,
+            .chip {
+                font-size: 0.68rem;
+                padding: 6px 10px;
+            }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -811,14 +872,13 @@
             <nav class="nav-links" aria-label="Main navigation">
                 <a href="#about">About</a>
                 <a href="#experience">Experience</a>
-                <a href="#projects">Projects</a>
-                <a href="#skills">Skills</a>
+                                <a href="#skills">Skills</a>
                 <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
             </nav>
 
             <div class="header-actions">
-                <a class="button secondary" href="HARINI K_Java_Backend_developer.pdf" download>Resume</a>
+                <a class="button secondary" href="HARINI_K_Java_Backend_Developer.pdf" download>Resume</a>
                 <button class="mobile-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
             </div>
         </div>
@@ -830,27 +890,27 @@
             <div class="hero-inner">
                 <div class="hero-grid">
                     <div class="hero-copy">
-                        <div class="title">Java Backend Engineer</div>
-                        <h1>Building the architecture behind reliable digital experiences.</h1>
+                        <div class="title">Java Backend Developer — Spring Boot &amp; Microservices</div>
+                        <h1>Building production-grade backend services.</h1>
                         <p class="summary">
-                            I engineer secure backend services, scalable APIs, and distributed applications using Java, Spring Boot, and modern infrastructure.
+                            I build scalable services for e-commerce platforms with Java 21, Spring Boot, and microservices, and own them end to end, from API design and third-party integrations through CI/CD, monitoring, and production support.
                         </p>
                         <div class="hero-actions">
-                            <a class="button" href="#projects">View Projects</a>
+                            <a class="button" href="#experience">View Experience</a>
                             <a class="button secondary" href="#contact">Contact Me</a>
                         </div>
                         <div class="stats" aria-label="Key experience stats">
                             <div class="stat">
-                                <strong>2+</strong>
+                                <strong>2.7+</strong>
                                 <span>Years</span>
                             </div>
                             <div class="stat">
-                                <strong>3</strong>
-                                <span>Core Roles</span>
+                                <strong>30%</strong>
+                                <span>Faster APIs</span>
                             </div>
                             <div class="stat">
-                                <strong>6</strong>
-                                <span>Core Skills</span>
+                                <strong>40%</strong>
+                                <span>Less manual deploys</span>
                             </div>
                         </div>
                     </div>
@@ -861,15 +921,15 @@
                             <div class="meta">
                                 <div class="avatar" aria-hidden="true">HK</div>
                                 <div class="info">
-                                    <strong>Java Backend Engineer</strong>
-                                    <span>Backend Systems</span>
+                                    <strong>Java Backend Developer</strong>
+                                    <span>Spring Boot &amp; Microservices</span>
                                 </div>
                             </div>
-                            <span class="status-pill">Backend-focused engineering</span>
+                            <span class="status-pill">Open to opportunities</span>
                             <ul>
-                                <li>Java 21, Spring Boot, REST APIs, microservices</li>
-                                <li>JWT, OAuth 2.0, PostgreSQL, Redis, AWS</li>
-                                <li>Jenkins, Docker, Linux, CI/CD, Grafana</li>
+                                <li>Java 21, Spring Boot, Spring Security, REST APIs, microservices</li>
+                                <li>Stripe payments, JWT, OAuth 2.0, marketplace integrations</li>
+                                <li>PostgreSQL, Redis, Docker, Jenkins, AWS, Grafana</li>
                             </ul>
                         </div>
                     </aside>
@@ -881,20 +941,20 @@
             <div class="container content-grid">
                 <div class="about-copy">
                     <div class="eyebrow">About</div>
-                    <h2>Engineering the systems that power digital products.</h2>
+                    <h2>Professional summary</h2>
                     <p>
-                        I am a Java backend engineer with hands-on experience designing and delivering backend services across e-commerce, service management, and workflow automation domains.
+                        I am a Java Backend Developer with 2.7+ years of experience building scalable, production-grade services for e-commerce platforms using Java 21, Spring Boot, and microservices architecture.
                     </p>
                     <p>
-                        My work focuses on building reliable APIs, secure authentication flows, scalable microservices, and optimized data access layers that support business-critical operations. I have contributed to systems that handle customer workflows, order processing, marketplace integrations, payment events, and service desk automation.
+                        I'm strong in Core Java, object-oriented design, Spring Security, and RESTful API development, with hands-on experience in payment integrations, authentication and authorization, marketplace connectivity, database optimization, and Linux-based deployments. I'm comfortable owning a Java service end to end, from API design and third-party integrations through CI/CD, monitoring, and production support.
                     </p>
                 </div>
 
                 <div>
                     <ul class="info-list">
                         <li><strong>Location</strong><span>Chennai, India</span></li>
-                        <li><strong>Phone</strong><span>+91 8248365290</span></li>
-                        <li><strong>Email</strong><span>harinikathiravan2002@gmail.com</span></li>
+                        <li><strong>Phone</strong><span><a href="tel:+918248365290">+91 8248365290</a></span></li>
+                        <li><strong>Email</strong><span><a href="mailto:harinikathiravan2002@gmail.com">harinikathiravan2002@gmail.com</a></span></li>
                         <li><strong>Portfolio</strong><span><a href="https://harinik2002.github.io/HARINI-PORTFOLIO" target="_blank" rel="noreferrer">harinik2002.github.io/HARINI-PORTFOLIO</a></span></li>
                         <li><strong>LinkedIn</strong><span><a href="https://linkedin.com/in/harini-k-9973a21b0" target="_blank" rel="noreferrer">linkedin.com/in/harini-k-9973a21b0</a></span></li>
                     </ul>
@@ -905,39 +965,41 @@
         <section id="experience" class="section">
             <div class="container">
                 <div class="eyebrow">Experience</div>
-                <h2>Professional Experience</h2>
+                <h2>Work Experience</h2>
 
                 <div class="experience-list">
                     <article class="experience-item">
                         <div class="role-head">
                             <div>
-                                <h3>Java Backend Engineer</h3>
+                                <h3>Application Engineer — Java Backend</h3>
                                 <div class="role-meta">
-                                    <span>Backend Systems</span>
+                                    <span>CommerceIQ</span>
                                     <span>Aug 2024 - Aug 2026</span>
                                 </div>
                             </div>
                         </div>
+                        <p class="project-name">Multi-Channel E-Commerce Platform &amp; Admin Portal</p>
                         <ul>
-                            <li>Engineered Java 21 and Spring Boot microservices to support customer, order, payment, promotion, and marketplace workflows in a multi-channel commerce ecosystem.</li>
-                            <li>Designed and exposed REST APIs for core business operations, enabling reliable service-to-service communication across distributed application components.</li>
-                            <li>Integrated Stripe for payment processing, subscription flows, webhook handling, and end-to-end transaction lifecycle management.</li>
-                            <li>Implemented JWT, refresh-token mechanisms, and Google OAuth 2.0 using Spring Security to secure authentication and authorisation across platform services.</li>
-                            <li>Connected marketplace integrations to synchronise order data and maintain consistency across third-party channels.</li>
-                            <li>Optimised API performance by 30% through Redis caching and PostgreSQL query improvements, reducing latency and improving response efficiency.</li>
-                            <li>Automated build and deployment workflows with Jenkins, Docker, and Linux to reduce manual deployment effort by 40%.</li>
-                            <li>Used Grafana and application metrics to monitor service behaviour, identify bottlenecks, and support production incident analysis.</li>
+                            <li>Developed Java 21 and Spring Boot microservices supporting customer, order, payment, promotion, and marketplace workflows.</li>
+                            <li>Designed and exposed RESTful APIs for core e-commerce operations using a layered controller–service–repository architecture.</li>
+                            <li>Integrated Stripe in Java for payment processing, subscriptions, webhook events, and transaction lifecycle management.</li>
+                            <li>Implemented JWT, refresh tokens, and Google OAuth2 using Spring Security for secure authentication and authorization.</li>
+                            <li>Built Java integrations with multiple third-party marketplace APIs to synchronize orders and keep order data consistent across channels.</li>
+                            <li>Improved API performance by 30% through Redis caching and PostgreSQL query optimization.</li>
+                            <li>Automated builds and deployments of Java services using Maven, Jenkins, Docker, and Linux, reducing manual deployment effort by 40%.</li>
+                            <li>Used Grafana monitoring and application metrics to identify performance bottlenecks and troubleshoot production incidents.</li>
                         </ul>
-                        <div class="role-badges" aria-label="Technology stack for backend engineering role">
+                        <div class="role-badges" aria-label="Technology stack for CommerceIQ role">
                             <span>Java 21</span>
                             <span>Spring Boot</span>
-                            <span>REST APIs</span>
                             <span>Spring Security</span>
-                            <span>JWT</span>
+                            <span>Stripe</span>
+                            <span>OAuth2</span>
                             <span>Redis</span>
                             <span>PostgreSQL</span>
-                            <span>AWS</span>
+                            <span>Maven</span>
                             <span>Jenkins</span>
+                            <span>Docker</span>
                             <span>Grafana</span>
                         </div>
                     </article>
@@ -945,121 +1007,55 @@
                     <article class="experience-item">
                         <div class="role-head">
                             <div>
-                                <h3>Software Engineer Intern</h3>
+                                <h3>Software Engineer Intern — Java Backend</h3>
                                 <div class="role-meta">
                                     <span>Zaaroz Services Private Limited</span>
                                     <span>Feb 2024 - May 2024</span>
                                 </div>
                             </div>
                         </div>
+                        <p class="project-name">Service Desk Management Platform</p>
                         <ul>
-                            <li>Developed backend REST APIs to support the full ticket lifecycle, including creation, assignment, escalation, and resolution workflows.</li>
-                            <li>Implemented role-based access control to manage permissions across distinct user roles and support secure operational access.</li>
-                            <li>Built real-time communication components using WebSockets, Redis, and Pusher for chat and notification-driven workflows.</li>
-                            <li>Designed database structures and optimised SQL queries for ticket, user, assignment, and communication data to improve system efficiency.</li>
-                            <li>Implemented validation and exception-handling mechanisms to strengthen API reliability and protect data integrity.</li>
-                            <li>Automated ticket assignment and escalation logic to reduce manual support overhead and improve operational flow.</li>
+                            <li>Developed Java backend REST APIs for end-to-end ticket lifecycle management, including creation, assignment, escalation, and resolution.</li>
+                            <li>Implemented role-based access control to manage permissions across different user roles.</li>
+                            <li>Built real-time communication using WebSockets, Redis, and Pusher for chat and notification workflows.</li>
+                            <li>Designed database structures and optimized SQL queries for ticket, user, assignment, and communication data.</li>
+                            <li>Implemented validation and centralized exception handling to improve API reliability and maintain data integrity.</li>
+                            <li>Developed backend workflows to automate ticket assignment and escalation, reducing manual support operations.</li>
                         </ul>
                         <div class="role-badges" aria-label="Technology stack for Zaaroz role">
+                            <span>Java</span>
                             <span>REST APIs</span>
+                            <span>RBAC</span>
                             <span>WebSockets</span>
                             <span>Redis</span>
-                            <span>SQL</span>
                             <span>Pusher</span>
-                            <span>RBAC</span>
+                            <span>SQL</span>
                         </div>
                     </article>
 
                     <article class="experience-item">
                         <div class="role-head">
                             <div>
-                                <h3>Intern Delivery</h3>
+                                <h3>Intern — Delivery</h3>
                                 <div class="role-meta">
                                     <span>Virtusa Consulting Services Pvt Ltd</span>
                                     <span>Jan 2023 - Apr 2023</span>
                                 </div>
                             </div>
                         </div>
+                        <p class="project-name">Product Warranty Claim Management Application — Java</p>
                         <ul>
-                            <li>Developed backend logic for a Java-based enterprise application that automates the warranty-claim
-workflow.</li>
-                            <li>Applied Core Java and OOP concepts — class hierarchies, inheritance, polymorphism, and reusable
-components — to model claim entities and process logic.</li>
-                            <li>Implemented business rules, data validations, approval routing, and SLA-based task management across
-the claim lifecycle.</li>
-                            <li>Debugged and tested application flows, and worked with business and engineering stakeholders to refine
-requirements.</li>
+                            <li>Developed backend logic for a Java-based enterprise application that automates the warranty-claim workflow.</li>
+                            <li>Applied Core Java and OOP concepts (class hierarchies, inheritance, polymorphism, and reusable components) to model claim entities and process logic.</li>
+                            <li>Implemented business rules, data validations, approval routing, and SLA-based task management across the claim lifecycle.</li>
+                            <li>Debugged and tested application flows, and worked with business and engineering stakeholders to refine requirements.</li>
                         </ul>
                         <div class="role-badges" aria-label="Technology stack for Virtusa role">
-                            <span>Java</span>
-                            <span>Workflow Automation</span>
-                            <span>Case Management</span>
+                            <span>Core Java</span>
+                            <span>OOP</span>
                             <span>Business Rules</span>
-                        </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="container">
-                <div class="eyebrow">Projects</div>
-                <h2>Selected Engineering Work</h2>
-
-                <div class="projects-grid">
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-number">01</span>
-                        </div>
-                        <h3>Multi-Channel E-Commerce Platform &amp; Admin Portal</h3>
-                        <ul>
-                            <li>Built a modular backend architecture supporting customer, order, payment, promotion, and marketplace workflows across a multi-channel commerce platform.</li>
-                            <li>Implemented secure and scalable APIs for operational flows, while integrating payment processing and external marketplace systems to keep business data consistent.</li>
-                            <li>Applied caching and database optimisation techniques to improve response efficiency and ensure resilient service delivery under production load.</li>
-                        </ul>
-                        <div class="role-badges" aria-label="Technologies used in e-commerce project">
-                            <span>Java 21</span>
-                            <span>Spring Boot</span>
-                            <span>Stripe</span>
-                            <span>PostgreSQL</span>
-                            <span>Redis</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-number">02</span>
-                        </div>
-                        <h3>Service Desk Management Platform</h3>
-                        <ul>
-                            <li>Developed backend services for end-to-end support operations, including ticket creation, assignment, escalation, and resolution tracking.</li>
-                            <li>Implemented role-based access controls and real-time communication flows to support secure collaboration and service responsiveness.</li>
-                            <li>Optimised SQL structures and API validation patterns to improve maintainability, integrity, and operational automation.</li>
-                        </ul>
-                        <div class="role-badges" aria-label="Technologies used in service desk project">
-                            <span>REST APIs</span>
-                            <span>WebSockets</span>
-                            <span>SQL</span>
-                            <span>Pusher</span>
-                            <span>Redis</span>
-                        </div>
-                    </article>
-
-                    <article class="project-card">
-                        <div class="project-top">
-                            <span class="project-number">03</span>
-                        </div>
-                        <h3>Product Warranty Claim Management Application</h3>
-                        <ul>
-                            <li>Contributed to a workflow automation solution built on the Pega platform for structured claim handling and approval processing.</li>
-                            <li>Configured case-management and business-rule workflows to support routing, SLA-based task management, and operational accountability.</li>
-                            <li>Worked with stakeholders to refine process logic and align automation with business requirements.</li>
-                        </ul>
-                        <div class="role-badges" aria-label="Technologies used in warranty claim project">
-                            <span>Pega</span>
-                            <span>Case Management</span>
                             <span>Workflow Automation</span>
-                            <span>Business Rules</span>
                         </div>
                     </article>
                 </div>
@@ -1069,10 +1065,10 @@ requirements.</li>
         <section id="skills" class="section">
             <div class="container">
                 <div class="eyebrow">Skills</div>
-                <h2>Technical Expertise</h2>
+                <h2>Technical Skills</h2>
                 <div class="skills-wrap">
                     <div class="skill-group">
-                        <h3>Programming Languages</h3>
+                        <h3>Languages</h3>
                         <div class="skill-pills">
                             <span class="chip">Java 21</span>
                             <span class="chip">SQL</span>
@@ -1081,19 +1077,41 @@ requirements.</li>
                     </div>
 
                     <div class="skill-group">
-                        <h3>Backend Engineering</h3>
+                        <h3>Core Java</h3>
                         <div class="skill-pills">
+                            <span class="chip">OOP</span>
+                            <span class="chip">Collections Framework</span>
+                            <span class="chip">Streams &amp; Lambdas</span>
+                            <span class="chip">Exception Handling</span>
+                            <span class="chip">Multithreading Basics</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Java Frameworks</h3>
+                        <div class="skill-pills">
+                            <span class="chip">Spring Boot</span>
                             <span class="chip">Spring Security</span>
+                            <span class="chip">Spring MVC</span>
+                            <span class="chip">Spring Data JPA</span>
+                            <span class="chip">Hibernate</span>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h3>Backend</h3>
+                        <div class="skill-pills">
                             <span class="chip">REST APIs</span>
                             <span class="chip">Microservices</span>
                             <span class="chip">JWT Authentication</span>
                             <span class="chip">OAuth 2.0</span>
                             <span class="chip">API Design</span>
+                            <span class="chip">WebSockets</span>
                         </div>
                     </div>
 
                     <div class="skill-group">
-                        <h3>Databases &amp; Caching</h3>
+                        <h3>Database &amp; Caching</h3>
                         <div class="skill-pills">
                             <span class="chip">PostgreSQL</span>
                             <span class="chip">MySQL</span>
@@ -1106,6 +1124,7 @@ requirements.</li>
                         <div class="skill-pills">
                             <span class="chip">AWS EC2</span>
                             <span class="chip">AWS S3</span>
+                            <span class="chip">Docker</span>
                             <span class="chip">Jenkins</span>
                             <span class="chip">Linux</span>
                             <span class="chip">CI/CD</span>
@@ -1113,11 +1132,11 @@ requirements.</li>
                     </div>
 
                     <div class="skill-group">
-                        <h3>Monitoring &amp; Development Tools</h3>
+                        <h3>Build &amp; Tools</h3>
                         <div class="skill-pills">
+                            <span class="chip">Maven</span>
                             <span class="chip">Git</span>
                             <span class="chip">GitHub</span>
-                            <span class="chip">Maven</span>
                             <span class="chip">Postman</span>
                             <span class="chip">Swagger</span>
                             <span class="chip">Grafana</span>
@@ -1127,13 +1146,16 @@ requirements.</li>
                     </div>
 
                     <div class="skill-group">
-                        <h3>Frameworks &amp; Platforms</h3>
+                        <h3>Other Skills</h3>
                         <div class="skill-pills">
-                            <span class="chip">Spring Boot</span>
-                            <span class="chip">Pega</span>
+                            <span class="chip">System Design</span>
+                            <span class="chip">Database Design</span>
+                            <span class="chip">Authentication &amp; Authorization</span>
+                            <span class="chip">Background Job Processing</span>
+                            <span class="chip">Task Scheduling (Cron Jobs)</span>
+                            <span class="chip">Agile/Scrum</span>
                         </div>
                     </div>
-
                 </div>
             </div>
         </section>
@@ -1141,11 +1163,11 @@ requirements.</li>
         <section id="education" class="section">
             <div class="container">
                 <div class="eyebrow">Education</div>
-                <h2>Academic Background</h2>
+                <h2>Education</h2>
                 <div class="education-grid">
                     <article class="edu-card">
                         <div class="time">Aug 2019 - Apr 2023</div>
-                        <h3>B.E. - Electronics and Communication Engineering</h3>
+                        <h3>BE - Electronics and Communication Engineering</h3>
                         <p>Sri Sairam Institute of Technology</p>
                     </article>
                 </div>
@@ -1155,19 +1177,19 @@ requirements.</li>
         <section id="certifications" class="section">
             <div class="container">
                 <div class="eyebrow">Certifications</div>
-                <h2>Professional Certifications</h2>
+                <h2>Certifications</h2>
                 <div class="cert-grid">
                     <article class="cert-card">
                         <h3>PEGA Certified Senior System Architect</h3>
                         <div class="issuer">Pega Systems</div>
                     </article>
                     <article class="cert-card">
-                        <h3>The Complete JavaScript Course 2023: From Zero to Expert!</h3>
-                        <div class="issuer">Udemy</div>
+                        <h3>Red Hat Certified System Administrator</h3>
+                        <div class="issuer">Red Hat</div>
                     </article>
                     <article class="cert-card">
-                        <h3>Red Hat Certified System Administrator</h3>
-                        <div class="issuer">Red Hat Linux</div>
+                        <h3>The Complete JavaScript Course 2023: From Zero to Expert!</h3>
+                        <div class="issuer">Udemy</div>
                     </article>
                 </div>
             </div>
@@ -1181,7 +1203,7 @@ requirements.</li>
                 <div class="contact-wrap">
                     <div class="contact-box">
                         <p>
-                            I build backend systems that are secure, scalable, and production-ready. I welcome opportunities to contribute to engineering teams building reliable digital products and high-impact platform experiences.
+                            I'm open to Java backend roles where I can own services end to end, from API design and integrations to deployment and production support.
                         </p>
                         <div class="contact-list">
                             <div class="contact-item">
@@ -1209,11 +1231,11 @@ requirements.</li>
 
                     <div class="contact-box">
                         <div class="eyebrow" style="margin-bottom: 16px;">Quick profile</div>
-                        <p><strong>Professional title:</strong> Java Backend Engineer</p>
-                        <p><strong>Core focus:</strong> Java backend systems, APIs, microservices, cloud deployment.</p>
-                        <p><strong>Primary stack:</strong> Java 21, Spring Boot, Spring Security, PostgreSQL, Redis, AWS.</p>
+                        <p><strong>Title:</strong> Java Backend Developer — Spring Boot &amp; Microservices</p>
+                        <p><strong>Experience:</strong> 2.7+ years building production e-commerce services</p>
+                        <p><strong>Primary stack:</strong> Java 21, Spring Boot, Spring Security, PostgreSQL, Redis, Docker, AWS</p>
                         <div class="hero-actions" style="margin-top: 24px;">
-                            <a class="button" href="HARINI K_Java_Backend_developer.pdf" download>Download Resume</a>
+                            <a class="button" href="HARINI_K_Java_Backend_Developer.pdf" download>Download Resume</a>
                         </div>
                     </div>
                 </div>
